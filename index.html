@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="LaunchGecko — discover what builders are shipping. Explore indie products, read founder stories and launch your own product."
+    />
+    <meta name="theme-color" content="#2455E8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>LaunchGecko — Discover what builders are building</title>
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('lg-theme');
+          var theme = stored === 'dark' || stored === 'light' ? stored : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
